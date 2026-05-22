@@ -1,0 +1,13 @@
+{
+  "name": "brain-dump-organizer",
+  "version": "1.0.0",
+  "description": "Capture mental chaos, then organize it into Now / Later / Trash with one clear next action.",
+  "author": {
+    "name": "ADHD Skills Suite",
+    "email": "support@adhd-skills.com",
+    "url": "https://adhd-skills.com"
+  },
+  "keywords": ["ADHD", "productivity", "focus", "neurodiversity"],
+  "license": "MIT",
+  "homepage": "https://adhd-skills.com/brain-dump-organizer"
+}
